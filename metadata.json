@@ -1,0 +1,7 @@
+{
+  "name": "Davletov Oybek Interactive Portfolio",
+  "description": "A high-end, visually stunning 3D-oriented personal portfolio with Gemini AI integration, smooth animations, and interactive elements.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
